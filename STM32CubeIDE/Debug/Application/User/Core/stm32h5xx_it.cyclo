@@ -1,0 +1,16 @@
+../../Drivers/STM32H5xx_HAL_Driver/Inc/stm32h5xx_ll_usart.h:3002:26:LL_USART_IsActiveFlag_RXNE_RXFNE	2
+../../Drivers/STM32H5xx_HAL_Driver/Inc/stm32h5xx_ll_usart.h:3915:26:LL_USART_IsEnabledIT_RXNE_RXFNE	2
+../../Drivers/STM32H5xx_HAL_Driver/Inc/stm32h5xx_ll_usart.h:4256:25:LL_USART_ReceiveData8	1
+../../Drivers/STM32H5xx_HAL_Driver/Inc/stm32h5xx_ll_gpio.h:894:22:LL_GPIO_SetOutputPin	1
+../../Drivers/STM32H5xx_HAL_Driver/Inc/stm32h5xx_ll_gpio.h:923:22:LL_GPIO_ResetOutputPin	1
+../../Drivers/STM32H5xx_HAL_Driver/Inc/stm32h5xx_ll_gpio.h:952:22:LL_GPIO_TogglePin	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:69:6:NMI_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:84:6:HardFault_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:99:6:MemManage_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:114:6:BusFault_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:129:6:UsageFault_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:144:6:SVC_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:157:6:DebugMon_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:170:6:PendSV_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:183:6:SysTick_Handler	1
+C:/ZETIN/UART/Core/Src/stm32h5xx_it.c:204:6:USART1_IRQHandler	6
